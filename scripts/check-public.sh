@@ -32,6 +32,9 @@ if ! test -z "$too_big"; then
   exit 1
 fi
 
+echo "== agister pages node --test pages/tests/*.test.js"
+node --test pages/tests/*.test.js
+
 echo "== agister go build ./..."
 go build ./...
 echo "== agister go vet ./..."

@@ -42,7 +42,7 @@ flowchart LR
   aCall --> wrappers["runtime wrappers<br/>bash · claude-code · codex"]
   wrappers --> supervisor["supervisor<br/>starts the program,<br/>ends its group"]
   supervisor --> program(["the agent's program"])
-  workflow --> runstore[("runstore<br/>record.json · events.jsonl")]
+  workflow --> runstore[("runstore<br/>run.jsonl")]
 ```
 
 Each arrow is a call through a port. The composition root,
@@ -117,6 +117,31 @@ less is warned that its plan grants more.
 `./agister inspect workflows` lists the composed workflows, and
 `./agister inspect workflow code_review` shows one. Runs with the
 Claude Code or Codex agents need those CLIs installed and signed in.
+
+## Watching runs
+
+`./agister status --last` reports the latest run as running, waiting,
+completed or failed, and distinguishes a stalled writer from a lost
+process. `./agister runs list` lists recent runs. Each run keeps one
+append-only `run.jsonl` under `home/runs/<run id>/`; export a portable
+copy with `./agister runs export <run-id> --to <directory>`.
+
+`./agister pages` opens a local browser view of the runs. Runs shows
+status, duration, cost and the calls within a run; Compare groups results
+by process and agent. It listens on loopback only. Pass `--no-open` to
+print its URL without opening a browser.
+
+## Tests
+
+Go and Node.js are needed for the standalone check:
+
+```sh
+sh scripts/check-public.sh
+```
+
+It checks the included Go modules, runs the web page's JavaScript tests,
+builds and vets the packages, runs race tests and checks the bash example
+above. Model end-to-end tests are opt-in and are not part of this check.
 
 ## Documentation
 
