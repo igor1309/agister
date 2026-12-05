@@ -1,10 +1,9 @@
-# cmd/agister, a call's definitions (docs/run-implementation.md,
-# "Definitions"; ADR-001, invariant 6), with spies in place of the
-# wrappers (ADR-009, rule 4). Settings as record.feature gives them:
-# home's agent "claude-opus" on its runtime "claude-code", and the
+# cmd/agister, a call's definitions (ADR-001, invariant 6), with spies in
+# place of the wrappers (ADR-009, rule 4). Settings as record.feature gives
+# them: home's agent "claude-opus" on its runtime "claude-code", and the
 # repository's process "ask", its prompts "ask" and "g" and its schema
-# "answer", as model.feature gives them. The run's id is "R"; git gives
-# "/r" HEAD "c1" and the content "t1".
+# "answer", as model.feature gives them. The run's id is "R"; git gives "/r"
+# HEAD "c1" and the content "t1".
 
 Feature: The composition records the definitions a call ran under
 

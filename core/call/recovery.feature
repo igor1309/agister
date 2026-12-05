@@ -1,7 +1,7 @@
-# core/call, a recovery turn (docs/run-implementation.md, "Recovery";
-# ADR-006, rules 3 to 5). Spies answer the runtime protocol, the watch,
-# the clock and the timer (ADR-009, rule 1). The step's recovery is 1
-# resume, its instruction "Go on.", unless a scenario says otherwise.
+# core/call, a recovery turn (ADR-006, rules 3 to 5). Spies answer the
+# runtime protocol, the watch, the clock and the timer (ADR-009, rule 1). The
+# step's recovery is 1 resume, its instruction "Go on.", unless a scenario
+# says otherwise.
 
 Feature: A stale turn is followed by a recovery turn
 

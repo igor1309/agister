@@ -1,8 +1,7 @@
-# core/call, a call at capacity made again on its fallback
-# (docs/run-implementation.md, "Capacity"; ADR-004, rule 8). Spies answer
-# the runtime protocol of each agent, the watch, the clock and the timer
-# (ADR-009, rule 1). The primary's every turn fails at capacity, its
-# reason "Selected model is at capacity", unless a scenario says
+# core/call, a call at capacity made again on its fallback (ADR-004, rule 8).
+# Spies answer the runtime protocol of each agent, the watch, the clock and
+# the timer (ADR-009, rule 1). The primary's every turn fails at capacity,
+# its reason "Selected model is at capacity", unless a scenario says
 # otherwise.
 
 Feature: A call at capacity falls back to another agent

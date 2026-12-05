@@ -1,6 +1,5 @@
-# cli's runs (docs/run-implementation.md, "Runs"; ADR-001, "Runs"): a
-# command on runs turned into a request on the port. A spy answers the
-# port in every test.
+# cli's runs (ADR-001, "Runs"): a command on runs turned into a request on
+# the port. A spy answers the port in every test.
 
 Feature: The command line exports a run
 

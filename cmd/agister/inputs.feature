@@ -1,10 +1,9 @@
-# cmd/agister, the sources (docs/run-implementation.md, "Inputs and
-# progress"; ADR-010, rule 2): the composition plugs file, git.revision
-# and git.changed_files into core, with spies in place of git and of the
-# files (ADR-009, rule 4). Settings: home's as shipped, with the
+# cmd/agister, the sources (ADR-010, rule 2): the composition plugs file,
+# git.revision and git.changed_files into core, with spies in place of git
+# and of the files (ADR-009, rule 4). Settings: home's as shipped, with the
 # repository's bash process "say" of the script "echo \"$what\"" and the
-# input named by each scenario; a git whose worktree root of "/r" and
-# below is "/r".
+# input named by each scenario; a git whose worktree root of "/r" and below
+# is "/r".
 
 Feature: The composition gives a step its file and git inputs
 

@@ -1,7 +1,6 @@
-# runtime/codex, the tool calls a turn reports (docs/run-implementation.md,
-# "Inputs and progress", "Recovery"): best effort, read from its JSON events
-# as the lines come. A spy answers in place of the supervisor, fed recorded
-# lines (ADR-009, rule 3).
+# runtime/codex, the tool calls a turn reports: best effort, read from its
+# JSON events as the lines come. A spy answers in place of the supervisor,
+# fed recorded lines (ADR-009, rule 3).
 
 Feature: The codex wrapper reports the tool calls it recognizes
 

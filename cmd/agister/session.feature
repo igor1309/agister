@@ -1,11 +1,10 @@
-# cmd/agister, a binding continuing a session (docs/run-implementation.md,
-# "A binding continuing a session"; ADR-004, rule 5): a step of a run
-# continuing an earlier step's session, with spies in place of the
-# wrappers (ADR-009, rule 4). Settings as record.feature gives them, with
-# a workflow "talk": the step "first", then "second", continuing
-# "first"'s session, each of the process "ask" on "claude-opus" given the
-# param q. The run's id is "R"; git gives "/r" HEAD "c1" and its content
-# "t1" until a turn writes "t2"; claude-code reports the session "s1".
+# cmd/agister, a binding continuing a session (ADR-004, rule 5): a step of a
+# run continuing an earlier step's session, with spies in place of the
+# wrappers (ADR-009, rule 4). Settings as record.feature gives them, with a
+# workflow "talk": the step "first", then "second", continuing "first"'s
+# session, each of the process "ask" on "claude-opus" given the param q. The
+# run's id is "R"; git gives "/r" HEAD "c1" and its content "t1" until a turn
+# writes "t2"; claude-code reports the session "s1".
 
 Feature: The composition continues a session inside a run
 

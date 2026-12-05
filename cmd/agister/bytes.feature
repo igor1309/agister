@@ -1,7 +1,6 @@
-# cmd/agister, a definition's bytes (docs/run-implementation.md, "A
-# definition's bytes"; ADR-001, invariant 6), with spies in place of the
-# wrappers (ADR-009, rule 4). Settings as definitions.feature gives
-# them. The run's id is "R"; git gives "/r" HEAD "c1" and the content
+# cmd/agister, a definition's bytes (ADR-001, invariant 6), with spies in
+# place of the wrappers (ADR-009, rule 4). Settings as definitions.feature
+# gives them. The run's id is "R"; git gives "/r" HEAD "c1" and the content
 # "t1".
 
 Feature: The composition keeps the bytes of a run's definitions

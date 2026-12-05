@@ -1,6 +1,5 @@
-# git, a wrapper (docs/run-implementation.md, "Inputs and progress"): a
-# revision's commit and the files a change touched. Contract tests
-# against git itself, in a temporary folder (ADR-009, rule 3).
+# git, a wrapper: a revision's commit and the files a change touched.
+# Contract tests against git itself, in a temporary folder (ADR-009, rule 3).
 
 Feature: git gives a revision's commit and the files changed
 

@@ -1,6 +1,5 @@
-# cmd/agister, progress (docs/run-implementation.md, "Inputs and
-# progress"): best effort, what core reports of a run printed to stderr
-# as it comes, with spies in place of the wrappers (ADR-009, rule 4).
+# cmd/agister, progress: best effort, what core reports of a run printed to
+# stderr as it comes, with spies in place of the wrappers (ADR-009, rule 4).
 # Settings: home's as shipped, with the repository's process "ask" on a
 # model, as model.feature gives it.
 

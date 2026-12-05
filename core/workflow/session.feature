@@ -1,6 +1,5 @@
-# core/workflow, a step continuing a session (docs/run-implementation.md,
-# "A binding continuing a session"; ADR-011, rule 3): a step given the
-# session an earlier step's call reported. A spy answers its port, to
+# core/workflow, a step continuing a session (ADR-011, rule 3): a step given
+# the session an earlier step's call reported. A spy answers its port, to
 # call a step (ADR-012, rule 1).
 
 Feature: A step continues an earlier step's session

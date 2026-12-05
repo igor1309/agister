@@ -1,9 +1,6 @@
-# git, a wrapper (docs/run-implementation.md, "A step in a held
-# worktree", "Records" and "A call's changes"): a worktree's HEAD,
-# whether its content is HEAD's, its content, and the changes from a
-# commit to a tree.
-# Contract tests against git itself, in a temporary folder (ADR-009,
-# rule 3).
+# git, a wrapper: a worktree's HEAD, whether its content is HEAD's, its
+# content, and the changes from a commit to a tree. Contract tests against
+# git itself, in a temporary folder (ADR-009, rule 3).
 
 Feature: git gives a worktree's HEAD, whether it is clean, and its content
 

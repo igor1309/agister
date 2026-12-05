@@ -64,22 +64,18 @@ type turn struct {
 	runtime  call.Runtime
 }
 
-// runs answers cli's run from resolve and core (docs/run-implementation.md,
-// "The first run", "A step on a model runtime", "Inputs and progress", "A
-// step in a held worktree" and "Parallel steps and a join"): a request
-// resolves over
-// the settings of home's folder and its launch directory, read once; what
-// this slice does not run is refused before anything runs; and the
-// workflow runs in the root of the git worktree that holds the launch
-// directory, a signal cancelling it, each step on the turn of the contract
-// its agent's runtime names. A call's output is checked against its schema
-// by the validator, and its inputs are read through sourcing; each call is
-// admitted against its worktree, and holds it, through holding; what each
-// step is doing is told to events. Each run that reaches core is recorded
-// in store (docs/run-implementation.md, "Records"); a run that continues
-// one store keeps is checked against it first, and its step resumes that
-// run's session ("Continuation"); a step continuing an earlier step's
-// session resumes it ("A binding continuing a session").
+// runs answers cli's run from resolve and core: a request resolves over the
+// settings of home's folder and its launch directory, read once; what this
+// slice does not run is refused before anything runs; and the workflow runs
+// in the root of the git worktree that holds the launch directory, a signal
+// cancelling it, each step on the turn of the contract its agent's runtime
+// names. A call's output is checked against its schema by the validator, and
+// its inputs are read through sourcing; each call is admitted against its
+// worktree, and holds it, through holding; what each step is doing is told
+// to events. Each run that reaches core is recorded in store; a run that
+// continues one store keeps is checked against it first, and its step
+// resumes that run's session; a step continuing an earlier step's session
+// resumes it.
 type runs struct {
 	home      string
 	links     links
@@ -1423,30 +1419,28 @@ type admission interface {
 	Make(ctx context.Context, request admit.Request, made func(ctx context.Context), told func(admit.Facts)) error
 }
 
-// stepCalls answers core/workflow's caller from core/inputs, core/admit
-// and core/call (ADR-001, "Core"): a step's process's inputs and
-// environment are resolved over the params its bindings give before its
-// call starts, the inputs given in the order its process declares them,
-// and one that cannot be resolved refuses the call, its turn not taken,
-// its reason why. The call is then admitted, its pin the commit its
-// git.revision input gives, and made through admit, which holds the
-// worktree while it is made; a call not admitted is refused as well. Each
-// call is made by the caller of its turn's contract, each tool call its
-// turns report, each stale turn and each turn at capacity given on to
-// core/workflow's report, and no other line, which the progress skips. A
-// call whose turns at capacity are spent is made again, fresh, on its
-// agent's fallback, where it has one, inside the same hold (ADR-004, rule
-// 8): reported, kept as the fallback's call with the agent's as its
-// primary, and warned of in its result. A call with no usage,
-// as on bash, has every count of it unknown. Each call, refused or made,
-// is told to records as it ends, with the inputs it was given, none for a
-// call whose inputs were refused, and the worktree's facts admit told of
-// it. A call is taken from the run reused, where it may be, and neither
-// admitted nor made; a call of a session's chain never is. A call
-// continuing a session is given it, continues the session's latest call
-// in the run whose id is run, and is admitted only where the worktree is
-// as that call left it (docs/run-implementation.md, "A binding continuing
-// a session").
+// stepCalls answers core/workflow's caller from core/inputs, core/admit and
+// core/call (ADR-001, "Core"): a step's process's inputs and environment are
+// resolved over the params its bindings give before its call starts, the
+// inputs given in the order its process declares them, and one that cannot
+// be resolved refuses the call, its turn not taken, its reason why. The call
+// is then admitted, its pin the commit its git.revision input gives, and
+// made through admit, which holds the worktree while it is made; a call not
+// admitted is refused as well. Each call is made by the caller of its turn's
+// contract, each tool call its turns report, each stale turn and each turn
+// at capacity given on to core/workflow's report, and no other line, which
+// the progress skips. A call whose turns at capacity are spent is made
+// again, fresh, on its agent's fallback, where it has one, inside the same
+// hold (ADR-004, rule 8): reported, kept as the fallback's call with the
+// agent's as its primary, and warned of in its result. A call with no usage,
+// as on bash, has every count of it unknown. Each call, refused or made, is
+// told to records as it ends, with the inputs it was given, none for a call
+// whose inputs were refused, and the worktree's facts admit told of it. A
+// call is taken from the run reused, where it may be, and neither admitted
+// nor made; a call of a session's chain never is. A call continuing a
+// session is given it, continues the session's latest call in the run whose
+// id is run, and is admitted only where the worktree is as that call left
+// it.
 type stepCalls struct {
 	inputs   declaredResolver
 	admits   admission

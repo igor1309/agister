@@ -1,15 +1,11 @@
-# cmd/agister, the run (docs/run-implementation.md, "The first run" and
-# "A step on a model runtime", "Inputs and progress", "A step in a
-# held worktree" and "Parallel steps and a join";
-# ADR-001, "Starting a run"): cli's run answered from resolve and core,
-# with spies in place of the wrappers (ADR-009, rule 4): the settings,
-# home's as shipped with a bash process "say" whose prompt is the script
-# "echo \"$what\"" and its input "what" from the param "what", and a
-# workflow "pair" of two "say" steps, "a" given what=hi and "b" given
-# what from steps.a.outputs.stdout.head, its output "said" from
-# steps.b.outputs.stdout.head; a git,
-# whose worktree root of "/r" and below is "/r"; the bash wrapper; and a
-# signal source.
+# cmd/agister, the run (ADR-001, "Starting a run"): cli's run answered from
+# resolve and core, with spies in place of the wrappers (ADR-009, rule 4):
+# the settings, home's as shipped with a bash process "say" whose prompt is
+# the script "echo \"$what\"" and its input "what" from the param "what", and
+# a workflow "pair" of two "say" steps, "a" given what=hi and "b" given what
+# from steps.a.outputs.stdout.head, its output "said" from
+# steps.b.outputs.stdout.head; a git, whose worktree root of "/r" and below
+# is "/r"; the bash wrapper; and a signal source.
 
 Feature: The composition runs a request
 

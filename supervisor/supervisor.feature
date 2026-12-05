@@ -1,7 +1,6 @@
-# supervisor, a wrapper (docs/run-implementation.md, "The first run" and
-# "A step on a model runtime"; ADR-012, rule 6): starts a program and its
-# group, gives it its stdin, streams its stdout's lines, keeps the ends of
-# its output, and ends all it started. Contract tests against real programs
+# supervisor, a wrapper (ADR-012, rule 6): starts a program and its group,
+# gives it its stdin, streams its stdout's lines, keeps the ends of its
+# output, and ends all it started. Contract tests against real programs
 # (ADR-009, rule 3); a timer spy keeps the grace (rule 5).
 
 Feature: The supervisor runs a program and ends all it started

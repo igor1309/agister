@@ -1,6 +1,5 @@
-# core/call, a turn's tool calls (docs/run-implementation.md, "Inputs and
-# progress"): passed on as the runtime reports them. A spy answers the
-# runtime protocol (ADR-009, rule 1).
+# core/call, a turn's tool calls: passed on as the runtime reports them. A
+# spy answers the runtime protocol (ADR-009, rule 1).
 
 Feature: A call passes on the tool calls its turn reports
 

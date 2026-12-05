@@ -1,10 +1,9 @@
-# cmd/agister, a call's plan (docs/run-implementation.md, "A call's
-# plan"; ADR-001, invariant 6; ADR-003, rule 4), with spies in place of
-# the wrappers (ADR-009, rule 4). Settings as record.feature gives them:
-# the repository's process "ask", its permissions requiring
-# repository.read, as model.feature gives it, but declaring the param a
-# and its environment B=2 then A from the param a. The run's id is "R";
-# git gives "/r" HEAD "c1" and the content "t1".
+# cmd/agister, a call's plan (ADR-001, invariant 6; ADR-003, rule 4), with
+# spies in place of the wrappers (ADR-009, rule 4). Settings as
+# record.feature gives them: the repository's process "ask", its permissions
+# requiring repository.read, as model.feature gives it, but declaring the
+# param a and its environment B=2 then A from the param a. The run's id is
+# "R"; git gives "/r" HEAD "c1" and the content "t1".
 
 Feature: The composition records a call's plan
 

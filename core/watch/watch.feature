@@ -1,6 +1,5 @@
-# core/watch (docs/run-implementation.md, "A step in a held worktree",
-# "Recovery"; ADR-006, rule 1): a turn's staleness, observed over what its wrapper
-# reports, best effort. A clock spy and a timer spy keep its time
+# core/watch (ADR-006, rule 1): a turn's staleness, observed over what its
+# wrapper reports, best effort. A clock spy and a timer spy keep its time
 # (ADR-009, rule 5).
 
 Feature: A turn is watched for staleness

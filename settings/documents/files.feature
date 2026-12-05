@@ -1,10 +1,8 @@
-# settings/documents (docs/settings-implementation.md, steps 2 to 5;
-# ADR-002, rules 1, 3 and 4) is pure (ADR-001): given a snapshot, each
-# document's sources by kind and name, one slot per layer, and the
-# problems of its files, it gives one document: a definition, or its
-# problems.
-# This file: a document's files, as a record names them
-# (docs/run-implementation.md, "Definitions").
+# settings/documents (docs/settings-implementation.md, steps 2 to 5; ADR-002,
+# rules 1, 3 and 4) is pure (ADR-001): given a snapshot, each document's
+# sources by kind and name, one slot per layer, and the problems of its
+# files, it gives one document: a definition, or its problems.
+# This file: a document's files, as a record names them.
 
 Feature: Documents gives the files a document is made from
 

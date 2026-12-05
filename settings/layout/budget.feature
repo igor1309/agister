@@ -1,6 +1,5 @@
-# settings/layout (docs/run-implementation.md, "A daily budget"): home's
-# budget file. See reading.feature for what layout is given and what it
-# gives.
+# settings/layout: home's budget file. See reading.feature for what layout is
+# given and what it gives.
 
 Feature: Layout reads home's budget
 

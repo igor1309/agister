@@ -40,13 +40,12 @@ type continuation struct {
 	definitionBytes map[string][]byte
 }
 
-// continuationOf is the continuation of the run named run by built, asked
-// in the worktree whose root is root (docs/run-implementation.md,
-// "Continuation"; ADR-004, rule 5), or why it does not hold, each line:
-// built runs one step; the run is kept by kept, a run of one call, and
-// that call has a session; the session's latest call ran on built's agent,
-// in root, whose HEAD is that call's and whose content, read through
-// facts, is the content it recorded, not empty; and the prompt
+// continuationOf is the continuation of the run named run by built, asked in
+// the worktree whose root is root (ADR-004, rule 5), or why it does not
+// hold, each line: built runs one step; the run is kept by kept, a run of
+// one call, and that call has a session; the session's latest call ran on
+// built's agent, in root, whose HEAD is that call's and whose content, read
+// through facts, is the content it recorded, not empty; and the prompt
 // "continuation" resolves in docs.
 func continuationOf(ctx context.Context, run string, built plan, root string, kept keptRuns, facts continuedWorktree, docs runDocuments) (continuation, []string, error) {
 	refuse := func(format string, args ...any) (continuation, []string, error) {
@@ -188,9 +187,8 @@ func continuing(planned plannedCall, prompt string, definitions []runstore.Defin
 	return planned
 }
 
-// sessionsContinued is built, each step continuing an earlier step's
-// session continuing as continuing gives it (docs/run-implementation.md, "A
-// binding continuing a session"), or why it does not hold: the prompt
+// sessionsContinued is built, each step continuing an earlier step's session
+// continuing as continuing gives it, or why it does not hold: the prompt
 // "continuation" does not resolve in docs. A workflow none of whose steps
 // continues a session does not ask for the prompt.
 func sessionsContinued(built plan, docs runDocuments) (plan, []string) {

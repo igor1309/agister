@@ -13,12 +13,11 @@ import (
 	"github.com/igor1309/ai-labs/agister/core/workflow"
 )
 
-// progress answers core/workflow's events (docs/run-implementation.md,
-// "Inputs and progress"): each is printed to its writer as a short line,
-// for a person reading along, not a contract. Best effort: a line that
-// cannot be written is dropped, since the run's result does not depend on
-// it. A turn's tool calls come from the goroutine that reads its program's
-// stdout, so the lines are written one at a time.
+// progress answers core/workflow's events: each is printed to its writer as
+// a short line, for a person reading along, not a contract. Best effort: a
+// line that cannot be written is dropped, since the run's result does not
+// depend on it. A turn's tool calls come from the goroutine that reads its
+// program's stdout, so the lines are written one at a time.
 type progress struct {
 	mu sync.Mutex
 	w  io.Writer

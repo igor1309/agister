@@ -1,7 +1,6 @@
-# core/call (docs/run-implementation.md, "The first run"; ADR-012, rule 7;
-# ADR-001, invariant 3): a call is one turn on bash, ending in the result
-# shape. A spy answers the runtime protocol, a clock spy the time and a
-# timer spy the time limit (ADR-009, rule 1).
+# core/call (ADR-012, rule 7; ADR-001, invariant 3): a call is one turn on
+# bash, ending in the result shape. A spy answers the runtime protocol, a
+# clock spy the time and a timer spy the time limit (ADR-009, rule 1).
 
 Feature: A call makes its turn and ends in the result shape
 

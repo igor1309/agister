@@ -1,6 +1,6 @@
-# settings/resolve, a step continuing a session (docs/run-implementation.md,
-# "A binding continuing a session"; ADR-011, rule 3): what resolve checks
-# of the step a session is read from, beyond what bindings.feature gives.
+# settings/resolve, a step continuing a session (ADR-011, rule 3): what
+# resolve checks of the step a session is read from, beyond what
+# bindings.feature gives.
 
 Feature: Resolve checks the session a step continues
 

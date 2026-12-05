@@ -1,5 +1,4 @@
-# cli's run (docs/run-implementation.md, "The first run", "Continuation"
-# and "Reuse"; ADR-013): a command turned into a request on the port, the
+# cli's run (ADR-013): a command turned into a request on the port, the
 # result printed as JSON. A spy answers the port in every test.
 
 Feature: The command line runs a request

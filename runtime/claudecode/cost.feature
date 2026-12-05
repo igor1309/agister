@@ -1,7 +1,7 @@
-# runtime/claudecode, a turn's cost and budget (docs/run-implementation.md,
-# "A call's cost"; ADR-004, rule 7; ADR-012, rule 5). A spy answers in
-# place of the supervisor, fed recorded lines (ADR-009, rule 3). Claude
-# reports a resumed session's cost to date as the turn's.
+# runtime/claudecode, a turn's cost and budget (ADR-004, rule 7; ADR-012,
+# rule 5). A spy answers in place of the supervisor, fed recorded lines
+# (ADR-009, rule 3). Claude reports a resumed session's cost to date as the
+# turn's.
 
 Feature: The claude-code wrapper counts a turn's own cost
 

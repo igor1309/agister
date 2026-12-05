@@ -1,9 +1,8 @@
-// Package e2e_test is the end-to-end check (docs/run-implementation.md, "A
-// step on a model runtime", "Continuation" and "Recovery"): the built
-// agister runs a step on real claude-code and codex, on the owner's logins,
-// continues it, and recovers a stale turn. It costs a few cents, so
-// it is opt-in: its tests run only where AGISTER_E2E is 1, by
-// scripts/e2e.sh, and are skipped otherwise, saying so.
+// Package e2e_test is the end-to-end check: the built agister runs a step on
+// real claude-code and codex, on the owner's logins, continues it, and
+// recovers a stale turn. It costs a few cents, so it is opt-in: its tests
+// run only where AGISTER_E2E is 1, by scripts/e2e.sh, and are skipped
+// otherwise, saying so.
 package e2e_test
 
 import (

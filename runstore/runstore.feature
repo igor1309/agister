@@ -1,8 +1,6 @@
-# runstore, a wrapper (docs/run-implementation.md, "Records",
-# "Continuation", "Runs", "A call's changes", "Definitions" and "A
-# definition's bytes"; ADR-001, "Runs"): runs kept under a folder, each
-# a folder of its id.
-# Contract tests against real files, in a temporary folder (ADR-009, rule 3).
+# runstore, a wrapper (ADR-001, "Runs"): runs kept under a folder, each a
+# folder of its id. Contract tests against real files, in a temporary folder
+# (ADR-009, rule 3).
 
 Feature: runstore keeps runs
 

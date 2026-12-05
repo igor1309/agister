@@ -1,11 +1,10 @@
-# The end-to-end check (docs/run-implementation.md, "A step on a model
-# runtime", "Continuation" and "Recovery"): the built agister on real
-# programs, claude-code and codex on the owner's logins. Opt-in: run only
-# with AGISTER_E2E=1, by scripts/e2e.sh; skipped otherwise, saying so. A
-# scratch git repository holds a process "ask", its input "q" from the param
-# "q", its output schema an object of a string "answer"; AGISTER_HOME is a
-# copy of home with the agents "e2e-haiku", claude-code's model "haiku", and
-# "e2e-codex", codex at the effort "low", the least its models take.
+# The end-to-end check: the built agister on real programs, claude-code and
+# codex on the owner's logins. Opt-in: run only with AGISTER_E2E=1, by
+# scripts/e2e.sh; skipped otherwise, saying so. A scratch git repository
+# holds a process "ask", its input "q" from the param "q", its output schema
+# an object of a string "answer"; AGISTER_HOME is a copy of home with the
+# agents "e2e-haiku", claude-code's model "haiku", and "e2e-codex", codex at
+# the effort "low", the least its models take.
 
 Feature: agister runs a step on the real model runtimes
 

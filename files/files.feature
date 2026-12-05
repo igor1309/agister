@@ -1,7 +1,7 @@
 # files, a wrapper (docs/settings-implementation.md, "The composition"):
 # the operating system's filesystem, in its own types: a folder's
 # entries, a file's bytes, a folder's path with its links resolved,
-# and a lock file held shared or alone (docs/run-implementation.md).
+# and a lock file held shared or alone.
 # Contract tests against real files, in a temporary folder (ADR-009,
 # rule 3).
 

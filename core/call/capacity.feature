@@ -1,8 +1,7 @@
-# core/call, a turn at capacity retried (docs/run-implementation.md,
-# "Capacity"; ADR-004, rule 8). Spies answer the runtime protocol, the
-# watch, the clock and the timer (ADR-009, rule 1). A model step's turn
-# that fails at capacity gives a reply of the class "capacity", its
-# reason "Selected model is at capacity".
+# core/call, a turn at capacity retried (ADR-004, rule 8). Spies answer the
+# runtime protocol, the watch, the clock and the timer (ADR-009, rule 1). A
+# model step's turn that fails at capacity gives a reply of the class
+# "capacity", its reason "Selected model is at capacity".
 
 Feature: A turn failed on capacity is retried
 

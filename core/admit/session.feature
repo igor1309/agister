@@ -1,8 +1,7 @@
-# core/admit, a call continuing a session (docs/run-implementation.md,
-# "A binding continuing a session"; ADR-004, rule 5): admitted only where
-# the worktree is as the session's latest call left it, its HEAD the
-# one that call left ("A call's changes"). Spies answer the
-# worktree's facts, the hold and the call (ADR-009, rule 1).
+# core/admit, a call continuing a session (ADR-004, rule 5): admitted only
+# where the worktree is as the session's latest call left it, its HEAD the
+# one that call left. Spies answer the worktree's facts, the hold and the
+# call (ADR-009, rule 1).
 
 Feature: A call continuing a session finds the worktree as it was left
 

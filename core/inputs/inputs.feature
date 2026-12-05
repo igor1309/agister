@@ -1,7 +1,6 @@
-# core/inputs (docs/run-implementation.md, "The first run"; ADR-010):
-# a call's inputs resolved from their sources, before it starts, to a
-# value and its identity. Sources are ports the test plugs in by name
-# (ADR-010, rule 2).
+# core/inputs (ADR-010): a call's inputs resolved from their sources, before
+# it starts, to a value and its identity. Sources are ports the test plugs in
+# by name (ADR-010, rule 2).
 
 Feature: Inputs are resolved from their sources
 

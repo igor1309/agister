@@ -31,10 +31,9 @@ type changes interface {
 	Changed(ctx context.Context, dir, base, head string) ([]string, error)
 }
 
-// sourcing is what a run's inputs are read from (docs/run-implementation.md,
-// "Inputs and progress"): a file's text and whether a path a brief names
-// exists, of files; a revision's commit and the files changed between two,
-// of git.
+// sourcing is what a run's inputs are read from: a file's text and whether a
+// path a brief names exists, of files; a revision's commit and the files
+// changed between two, of git.
 type sourcing struct {
 	texts   fileTexts
 	paths   pathExistence

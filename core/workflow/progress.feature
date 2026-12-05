@@ -1,9 +1,7 @@
-# core/workflow, progress (docs/run-implementation.md, "Inputs and
-# progress" and "Reuse"): each step's start or the call it reused, as its
-# call reports them, its tool calls and its end reported to the events
-# port by the step's name. Spies answer its ports (ADR-009, rule 1); the
-# call port reports each step's start first, unless a scenario says
-# otherwise.
+# core/workflow, progress: each step's start or the call it reused, as its
+# call reports them, its tool calls and its end reported to the events port
+# by the step's name. Spies answer its ports (ADR-009, rule 1); the call port
+# reports each step's start first, unless a scenario says otherwise.
 
 Feature: A workflow reports what each step is doing
 

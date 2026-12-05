@@ -1,7 +1,6 @@
-# runtime/claudecode, the tool calls a turn reports
-# (docs/run-implementation.md, "Inputs and progress", "Recovery"): read from
-# stream-json as the lines come. A spy answers in place of the supervisor,
-# fed recorded lines (ADR-009, rule 3).
+# runtime/claudecode, the tool calls a turn reports: read from stream-json as
+# the lines come. A spy answers in place of the supervisor, fed recorded
+# lines (ADR-009, rule 3).
 
 Feature: The claude-code wrapper reports each tool call as it reads it
 

@@ -1,8 +1,7 @@
-# runtime/codex, the codex wrapper's turn (docs/run-implementation.md, "A
-# step on a model runtime"; ADR-003, rule 6): codex exec through the
-# supervisor, its JSON events read. A spy answers in place of the
-# supervisor, fed recorded lines (ADR-009, rule 3); the schema's folder is
-# a temporary directory.
+# runtime/codex, the codex wrapper's turn (ADR-003, rule 6): codex exec
+# through the supervisor, its JSON events read. A spy answers in place of the
+# supervisor, fed recorded lines (ADR-009, rule 3); the schema's folder is a
+# temporary directory.
 
 Feature: The codex wrapper runs a turn
 

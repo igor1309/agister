@@ -1,9 +1,9 @@
-# cmd/agister, records (docs/run-implementation.md, "Records"; ADR-001,
-# invariants 6 and 7): a run's record, with spies in place of the
-# wrappers (ADR-009, rule 4). Settings: as run.feature gives them, with
-# the repository's process "ask" on a model, as model.feature gives it; the
-# clock reads 2026-10-17 07:16:18 UTC at the start, randomness gives
-# "55fd36", and git gives "/r" HEAD "c1" and its content "t1".
+# cmd/agister, records (ADR-001, invariants 6 and 7): a run's record, with
+# spies in place of the wrappers (ADR-009, rule 4). Settings: as run.feature
+# gives them, with the repository's process "ask" on a model, as
+# model.feature gives it; the clock reads 2026-10-17 07:16:18 UTC at the
+# start, randomness gives "55fd36", and git gives "/r" HEAD "c1" and its
+# content "t1".
 
 Feature: The composition records each run
 

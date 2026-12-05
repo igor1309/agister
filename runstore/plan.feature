@@ -1,7 +1,6 @@
-# runstore, a wrapper (docs/run-implementation.md, "A call's plan";
-# ADR-001, invariant 6): a call's permissions and environment in its
-# run's record. Contract tests against real files, in a temporary folder
-# (ADR-009, rule 3).
+# runstore, a wrapper (ADR-001, invariant 6): a call's permissions and
+# environment in its run's record. Contract tests against real files, in a
+# temporary folder (ADR-009, rule 3).
 
 Feature: runstore keeps a call's plan
 

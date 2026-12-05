@@ -1,10 +1,9 @@
-# cmd/agister, a continuation (docs/run-implementation.md,
-# "Continuation"; ADR-004, rule 5): a run continuing an earlier run's
-# call, with spies in place of the wrappers (ADR-009, rule 4). Settings
+# cmd/agister, a continuation (ADR-004, rule 5): a run continuing an earlier
+# run's call, with spies in place of the wrappers (ADR-009, rule 4). Settings
 # as record.feature gives them; runstore keeps the run "R1", one call,
-# "R1/ask", of the process "ask" on "claude-opus", its root "/r", HEAD
-# "c1", content "t1" and session "s1"; git gives "/r" HEAD "c1" and its
-# content "t1".
+# "R1/ask", of the process "ask" on "claude-opus", its root "/r", HEAD "c1",
+# content "t1" and session "s1"; git gives "/r" HEAD "c1" and its content
+# "t1".
 
 Feature: The composition continues an earlier run's call
 

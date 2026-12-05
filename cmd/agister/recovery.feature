@@ -1,8 +1,8 @@
-# cmd/agister, recovery (docs/run-implementation.md, "Recovery";
-# ADR-006, rule 3): a process's recovery reaching core, and a stale
-# turn reported, with spies in place of the wrappers (ADR-009, rule 4).
-# Settings as progress.feature gives them, the process "ask" given the
-# staleness limit no_event 1m and a recovery of 1 resume, "Go on.".
+# cmd/agister, recovery (ADR-006, rule 3): a process's recovery reaching
+# core, and a stale turn reported, with spies in place of the wrappers
+# (ADR-009, rule 4). Settings as progress.feature gives them, the process
+# "ask" given the staleness limit no_event 1m and a recovery of 1 resume, "Go
+# on.".
 
 Feature: The composition recovers a stale turn
 

@@ -1,10 +1,9 @@
-# cmd/agister, a call's cost (docs/run-implementation.md, "A call's
-# cost"; ADR-004, rule 7; ADR-012, rule 5), with spies in place of the
-# wrappers (ADR-009, rule 4). Settings as record.feature gives them, the
-# repository's process "ask" as model.feature gives it, but declaring the
-# cost limit 1. The run's id is "R"; git gives "/r" HEAD "c1" and the
-# content "t1"; claude-code completes, its session "s1", its cost 0.25
-# and its session's cost 0.25, unless a scenario says otherwise.
+# cmd/agister, a call's cost (ADR-004, rule 7; ADR-012, rule 5), with spies
+# in place of the wrappers (ADR-009, rule 4). Settings as record.feature
+# gives them, the repository's process "ask" as model.feature gives it, but
+# declaring the cost limit 1. The run's id is "R"; git gives "/r" HEAD "c1"
+# and the content "t1"; claude-code completes, its session "s1", its cost
+# 0.25 and its session's cost 0.25, unless a scenario says otherwise.
 
 Feature: The composition keeps a call to its cost limit
 

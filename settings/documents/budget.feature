@@ -1,6 +1,5 @@
-# settings/documents (docs/run-implementation.md, "A daily budget"):
-# home's budget file, which layout gives as bytes, typed. Its problems
-# are problems of no document.
+# settings/documents: home's budget file, which layout gives as bytes, typed.
+# Its problems are problems of no document.
 
 Feature: Documents types home's budget
 

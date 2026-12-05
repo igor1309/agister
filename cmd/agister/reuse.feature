@@ -1,13 +1,12 @@
-# cmd/agister, a reuse (docs/run-implementation.md, "Reuse"; ADR-001,
-# invariant 8): a run taking an earlier run's completed calls, with spies in
-# place of the wrappers (ADR-009, rule 4). Settings as record.feature
-# gives them, with a workflow "review": a parallel "reviews" of the steps
-# "a" and "b", each of the process "ask" on "codex-sol-61" given the
-# param q, then "judge", of the process "rule" on "claude-opus", given
-# the parallel's outputs. runstore keeps the run "R1" of "review" in
-# "/r", q "why": "a" and "b" completed, their root "/r", HEAD "c1" and
-# content "t1", "judge" failed, each call holding the definitions and
-# environment this run's call of its step has; git gives "/r" HEAD "c1"
+# cmd/agister, a reuse (ADR-001, invariant 8): a run taking an earlier run's
+# completed calls, with spies in place of the wrappers (ADR-009, rule 4).
+# Settings as record.feature gives them, with a workflow "review": a parallel
+# "reviews" of the steps "a" and "b", each of the process "ask" on
+# "codex-sol-61" given the param q, then "judge", of the process "rule" on
+# "claude-opus", given the parallel's outputs. runstore keeps the run "R1" of
+# "review" in "/r", q "why": "a" and "b" completed, their root "/r", HEAD
+# "c1" and content "t1", "judge" failed, each call holding the definitions
+# and environment this run's call of its step has; git gives "/r" HEAD "c1"
 # and content "t1".
 
 Feature: The composition reuses an earlier run's completed calls

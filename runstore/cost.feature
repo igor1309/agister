@@ -1,8 +1,6 @@
-# runstore, a wrapper (docs/run-implementation.md, "A call's cost";
-# ADR-001, invariant 6; "Codex's cost"): a call's session cost and its
-# cost's source in its run's record.
-# Contract tests against real files, in a temporary folder (ADR-009,
-# rule 3).
+# runstore, a wrapper (ADR-001, invariant 6): a call's session cost and its
+# cost's source in its run's record. Contract tests
+# against real files, in a temporary folder (ADR-009, rule 3).
 
 Feature: runstore keeps a call's session cost and cost source
 

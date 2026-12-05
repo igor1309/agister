@@ -1,6 +1,5 @@
-# The bash wrapper's turn (docs/run-implementation.md, "The first run";
-# ADR-012, rule 2): a script run by bash, through the supervisor. A spy
-# answers in place of the supervisor (ADR-009, rule 3).
+# The bash wrapper's turn (ADR-012, rule 2): a script run by bash, through
+# the supervisor. A spy answers in place of the supervisor (ADR-009, rule 3).
 
 Feature: The bash wrapper runs a script in one turn
 

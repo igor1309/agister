@@ -1,6 +1,6 @@
-# cmd/agister, capacity (docs/run-implementation.md, "Capacity"; ADR-004,
-# rule 8): a turn at capacity reported, with spies in place of the
-# wrappers (ADR-009, rule 4). Settings as progress.feature gives them.
+# cmd/agister, capacity (ADR-004, rule 8): a turn at capacity reported, with
+# spies in place of the wrappers (ADR-009, rule 4). Settings as
+# progress.feature gives them.
 
 Feature: The composition reports a turn at capacity
 

@@ -1,7 +1,6 @@
-# runtime/claudecode, the claude-code wrapper's turn
-# (docs/run-implementation.md, "A step on a model runtime"; ADR-003,
-# rule 6): claude -p through the supervisor, its stream-json read. A spy
-# answers in place of the supervisor, fed recorded lines (ADR-009, rule 3).
+# runtime/claudecode, the claude-code wrapper's turn (ADR-003, rule 6):
+# claude -p through the supervisor, its stream-json read. A spy answers in
+# place of the supervisor, fed recorded lines (ADR-009, rule 3).
 
 Feature: The claude-code wrapper runs a turn
 

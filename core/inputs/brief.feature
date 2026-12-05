@@ -1,7 +1,6 @@
-# core/inputs, a brief form (docs/run-implementation.md, "Inputs and
-# progress"; ADR-010, rule 5): a text input checked against the forms it
-# names, structure never meaning. A spy answers whether a path exists.
-# The form "f": "## Goal" required, referring to a file; "## Notes"
+# core/inputs, a brief form (ADR-010, rule 5): a text input checked against
+# the forms it names, structure never meaning. A spy answers whether a path
+# exists. The form "f": "## Goal" required, referring to a file; "## Notes"
 # optional; "## Open" required, reading "None.".
 
 Feature: A text input is checked against its brief forms

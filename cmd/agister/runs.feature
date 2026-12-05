@@ -1,7 +1,7 @@
-# cmd/agister, runs (docs/run-implementation.md, "Runs"; ADR-001,
-# invariant 6 and "Runs"; ADR-010, rule 4): what a run's calls were given,
-# recorded, and a run exported, with spies in place of the wrappers
-# (ADR-009, rule 4). Settings and facts as record.feature gives them.
+# cmd/agister, runs (ADR-001, invariant 6 and "Runs"; ADR-010, rule 4): what
+# a run's calls were given, recorded, and a run exported, with spies in place
+# of the wrappers (ADR-009, rule 4). Settings and facts as record.feature
+# gives them.
 
 Feature: The composition records what a run was given, and exports it
 

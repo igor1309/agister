@@ -1,6 +1,5 @@
-# core/call, a stale turn (docs/run-implementation.md, "A step in a held
-# worktree"; ADR-006, rule 2). Spies answer the runtime protocol and the
-# watch (ADR-009, rule 1).
+# core/call, a stale turn (ADR-006, rule 2). Spies answer the runtime
+# protocol and the watch (ADR-009, rule 1).
 
 Feature: A stale turn ends its call
 

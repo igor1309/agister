@@ -1,10 +1,9 @@
-# cmd/agister, a daily budget (docs/run-implementation.md, "A daily
-# budget"; ADR-014), with spies in place of the wrappers (ADR-009, rule
-# 4). Settings as record.feature and run.feature give them, the process
-# "ask" with no cost limit; home's budget file "daily: {cost: 20}". The
-# host's time zone is UTC+3, its clock 2026-10-20 10:00 there, so the
-# run's id is "20261020T070000Z-ffffff"; git gives "/r" HEAD "c1" and
-# the content "t1"; claude-code completes, its cost 1. runstore keeps:
+# cmd/agister, a daily budget (ADR-014), with spies in place of the wrappers
+# (ADR-009, rule 4). Settings as record.feature and run.feature give them,
+# the process "ask" with no cost limit; home's budget file "daily: {cost:
+# 20}". The host's time zone is UTC+3, its clock 2026-10-20 10:00 there, so
+# the run's id is "20261020T070000Z-ffffff"; git gives "/r" HEAD "c1" and the
+# content "t1"; claude-code completes, its cost 1. runstore keeps:
 # - "20261017T090000Z-aaaaaa", a call started 2026-10-20 06:00 UTC, its
 #   cost 50, a run from before the day before;
 # - "20261019T200000Z-bbbbbb", calls started 2026-10-19 20:00 UTC, its

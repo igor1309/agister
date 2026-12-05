@@ -1,6 +1,5 @@
-# core/workflow (docs/run-implementation.md, "The first run"; ADR-011,
-# rules 3 and 5): a workflow of steps, run in order. A spy answers its
-# port, to call a step (ADR-012, rule 1).
+# core/workflow (ADR-011, rules 3 and 5): a workflow of steps, run in order.
+# A spy answers its port, to call a step (ADR-012, rule 1).
 
 Feature: A workflow's steps run in order
 

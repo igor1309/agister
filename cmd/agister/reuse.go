@@ -13,10 +13,9 @@ import (
 	"github.com/igor1309/ai-labs/agister/runstore"
 )
 
-// reuseOf is the record of the run named run, which request reuses
-// (docs/run-implementation.md, "Reuse"), or why it does not hold, each
-// line: the run is kept by kept, and its request is request's, the same
-// workflow, or the same process and agent.
+// reuseOf is the record of the run named run, which request reuses, or why
+// it does not hold, each line: the run is kept by kept, and its request is
+// request's, the same workflow, or the same process and agent.
 func reuseOf(run string, request cli.Request, kept keptRuns) (runstore.Record, []string, error) {
 	record, err := kept.Record(run)
 	if errors.Is(err, fs.ErrNotExist) {

@@ -1,13 +1,12 @@
-# cmd/agister, a step on a model runtime (docs/run-implementation.md, "A
-# step on a model runtime"; ADR-003, rule 6): the composition builds a
-# model's turn from the resolved settings and the snapshot's documents,
-# with spies in place of the wrappers (ADR-009, rule 4): the settings,
-# home's as shipped with the repository's process "ask", its prompt "ask"
-# of the text "p", its guidance "g" of the text "rules", its instruction
-# "i", its input "q" from the param "q", its environment A=1, its output
-# schema "answer", its permissions requiring repository.read; a git, whose
-# worktree root of "/r" is "/r"; the bash, claude-code and codex wrappers;
-# and the validator.
+# cmd/agister, a step on a model runtime (ADR-003, rule 6): the composition
+# builds a model's turn from the resolved settings and the snapshot's
+# documents, with spies in place of the wrappers (ADR-009, rule 4): the
+# settings, home's as shipped with the repository's process "ask", its prompt
+# "ask" of the text "p", its guidance "g" of the text "rules", its
+# instruction "i", its input "q" from the param "q", its environment A=1, its
+# output schema "answer", its permissions requiring repository.read; a git,
+# whose worktree root of "/r" is "/r"; the bash, claude-code and codex
+# wrappers; and the validator.
 
 Feature: The composition runs a step on a model runtime
 

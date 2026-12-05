@@ -1,12 +1,11 @@
-# cmd/agister, a call's changes (docs/run-implementation.md, "A call's
-# changes"; ADR-004, rule 4): the HEAD a call left and a pinned call's
-# patch, with spies in place of the wrappers (ADR-009, rule 4). Settings
-# as record.feature gives them, with the process "fix" on "claude-opus",
-# read-write, its revision pinned to the input "base", a git.revision of
-# the param base. The run's id is "R"; git names "main" in "/r" the
-# commit "c1", gives "/r" HEAD "c1" and the content "t1" until a turn
-# ends, then HEAD "c2" and the content "t2", and the changes from "c1" to
-# "t2" the patch "d1".
+# cmd/agister, a call's changes (ADR-004, rule 4): the HEAD a call left and a
+# pinned call's patch, with spies in place of the wrappers (ADR-009, rule 4).
+# Settings as record.feature gives them, with the process "fix" on
+# "claude-opus", read-write, its revision pinned to the input "base", a
+# git.revision of the param base. The run's id is "R"; git names "main" in
+# "/r" the commit "c1", gives "/r" HEAD "c1" and the content "t1" until a
+# turn ends, then HEAD "c2" and the content "t2", and the changes from "c1"
+# to "t2" the patch "d1".
 
 Feature: The composition records a call's changes
 

@@ -1,7 +1,6 @@
-# core/call, what a call keeps of its reply (docs/run-implementation.md,
-# "A step on a model runtime"; ADR-001, invariant 3; ADR-012, rule 5):
-# usage, session, cost and reason. A spy answers the runtime protocol and
-# a validator spy the schema (ADR-009, rule 1).
+# core/call, what a call keeps of its reply (ADR-001, invariant 3; ADR-012,
+# rule 5): usage, session, cost and reason. A spy answers the runtime
+# protocol and a validator spy the schema (ADR-009, rule 1).
 
 Feature: A call keeps its reply's usage, session, cost and reason
 

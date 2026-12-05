@@ -1,9 +1,8 @@
-# core/call, a call's cost and its cost limit (docs/run-implementation.md,
-# "A call's cost"; ADR-004, rule 7; ADR-012, rule 5). Spies answer the
-# runtime protocol, the watch, the clock and the timer (ADR-009, rule 1).
-# A turn reports its own cost, and the session's cost after it. The
-# step's recovery is 1 resume, its instruction "Go on.", and its
-# staleness limit no_event 20m.
+# core/call, a call's cost and its cost limit (ADR-004, rule 7; ADR-012, rule
+# 5). Spies answer the runtime protocol, the watch, the clock and the timer
+# (ADR-009, rule 1). A turn reports its own cost, and the session's cost
+# after it. The step's recovery is 1 resume, its instruction "Go on.", and
+# its staleness limit no_event 20m.
 
 Feature: A call is kept to its cost limit
 

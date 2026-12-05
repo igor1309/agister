@@ -1,8 +1,7 @@
-# core/call, a call on a model (docs/run-implementation.md, "A step on a
-# model runtime" and "Continuation"; ADR-012, rules 2 and 7; ADR-001,
-# invariant 3): the inputs in the message, the reply checked against the
-# schema. A spy answers the runtime protocol, a validator spy the schema, a
-# clock spy the time and a timer spy the time limit (ADR-009, rule 1).
+# core/call, a call on a model (ADR-012, rules 2 and 7; ADR-001, invariant
+# 3): the inputs in the message, the reply checked against the schema. A spy
+# answers the runtime protocol, a validator spy the schema, a clock spy the
+# time and a timer spy the time limit (ADR-009, rule 1).
 
 Feature: A call on a model takes its inputs in its message
 

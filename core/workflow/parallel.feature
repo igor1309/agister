@@ -1,7 +1,6 @@
-# core/workflow, a parallel (docs/run-implementation.md, "Parallel steps
-# and a join"; ADR-011, rule 2): a parallel's steps called at once, its
-# outputs each step's end, in declaration order. Spies answer its ports
-# (ADR-009, rule 1).
+# core/workflow, a parallel (ADR-011, rule 2): a parallel's steps called at
+# once, its outputs each step's end, in declaration order. Spies answer its
+# ports (ADR-009, rule 1).
 
 Feature: A parallel's steps run side by side
 

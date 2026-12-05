@@ -1,6 +1,5 @@
-# runtime/codex, a turn's cost and usage through ccusage
-# (docs/run-implementation.md, "Codex's cost"; ADR-001, invariant 3). A
-# spy answers in place of the supervisor, fed recorded lines (ADR-009,
+# runtime/codex, a turn's cost and usage through ccusage (ADR-001, invariant
+# 3). A spy answers in place of the supervisor, fed recorded lines (ADR-009,
 # rule 3): codex's, then a lookup's, `ccusage codex session --json -O
 # --id <thread>`, giving the thread's total cost and tokens to date.
 

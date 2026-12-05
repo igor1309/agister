@@ -1,7 +1,6 @@
-# core/call, a call under a daily budget (docs/run-implementation.md, "A
-# daily budget"; ADR-004, rule 7). Spies answer the runtime protocol, the
-# watch, the clock and the timer (ADR-009, rule 1). A turn reports its
-# own cost, and the session's cost after it.
+# core/call, a call under a daily budget (ADR-004, rule 7). Spies answer the
+# runtime protocol, the watch, the clock and the timer (ADR-009, rule 1). A
+# turn reports its own cost, and the session's cost after it.
 
 Feature: A call is kept to what is left of the day
 

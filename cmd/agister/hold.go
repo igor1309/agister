@@ -25,10 +25,9 @@ type lockFiles interface {
 	Lock(file string, alone bool) (release func() error, err error)
 }
 
-// holding is what a run admits a call against and holds its worktree by
-// (docs/run-implementation.md, "A step in a held worktree"): a worktree's
-// HEAD, whether it is clean and its content, of git; and the lock files
-// under folder, of files.
+// holding is what a run admits a call against and holds its worktree by: a
+// worktree's HEAD, whether it is clean and its content, of git; and the lock
+// files under folder, of files.
 type holding struct {
 	facts  worktreeFacts
 	locks  lockFiles

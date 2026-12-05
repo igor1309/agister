@@ -1,8 +1,6 @@
-# core/admit (docs/run-implementation.md, "A step in a held worktree";
-# ADR-004, rules 2 and 3): a call admitted before it starts, made
+# core/admit (ADR-004, rules 2 and 3): a call admitted before it starts, made
 # through admit. Spies answer the worktree's facts, the hold, the call and
-# the port told an admitted call's worktree (ADR-009, rule 1);
-# "Records" for what it tells.
+# the port told an admitted call's worktree (ADR-009, rule 1).
 
 Feature: A call is admitted before it starts
 

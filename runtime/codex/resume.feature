@@ -1,7 +1,6 @@
-# runtime/codex, a resumed turn (docs/run-implementation.md, "Continuation"
-# and "Recovery"; ADR-004, rule 5; ADR-006, rule 3). A spy answers in place
-# of the supervisor (ADR-009, rule 3); the schema's folder is a temporary
-# directory.
+# runtime/codex, a resumed turn (ADR-004, rule 5; ADR-006, rule 3). A spy
+# answers in place of the supervisor (ADR-009, rule 3); the schema's folder
+# is a temporary directory.
 
 Feature: The codex wrapper resumes a session
 
